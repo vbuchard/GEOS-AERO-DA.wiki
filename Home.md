@@ -1,4 +1,4 @@
-Run GEOS-AERO DA
+ ## Run GEOS-AERO DA
 
 1 - git clone fv3-bundle: https://github.com/JCSDA/fv3-bundle.git
 
